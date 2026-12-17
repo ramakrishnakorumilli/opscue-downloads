@@ -1,8 +1,8 @@
 {
   "windows": {
-    "version": "0.3.0",
+    "version": "0.3.1",
     "minimum": null,
-    "url": "https://github.com/ramakrishnakorumilli/opscue-downloads/releases/tag/windows-v0.3.0",
+    "url": "https://github.com/ramakrishnakorumilli/opscue-downloads/releases/tag/windows-v0.3.1",
     "released": "2026-12-17"
   }
 }
